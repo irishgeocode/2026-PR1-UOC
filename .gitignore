@@ -1,0 +1,30 @@
+.DS_Store
+
+# --- Compilación y Salida ---
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# --- IDEs (Entornos de desarrollo) ---
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
