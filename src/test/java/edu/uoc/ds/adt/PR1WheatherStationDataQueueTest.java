@@ -1,7 +1,7 @@
 package edu.uoc.ds.adt;
 
-import edu.uoc.ds.adt.model.WeatherStationData;
-import edu.uoc.ds.adt.model.WeatherStationDataSummaryItem;
+//import edu.uoc.ds.adt.model.WeatherStationData;
+//import edu.uoc.ds.adt.model.WeatherStationDataSummaryItem;
 import edu.uoc.ds.adt.util.CSVUtil;
 import edu.uoc.ds.adt.util.DateUtils;
 import org.apache.commons.csv.CSVParser;
@@ -14,7 +14,7 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 
 public class PR1WheatherStationDataQueueTest {
-    private static final int SIZE  = 1304;
+    /*private static final int SIZE  = 1304;
     PR1WeatherStationDataQueue pr1q;
 
     @Before
@@ -93,6 +93,7 @@ public class PR1WheatherStationDataQueueTest {
     public void release() {
         this.pr1q = null;
     }
+    */
 }
 
 

@@ -5,15 +5,15 @@ import edu.uoc.ds.adt.sequential.QueueArrayImpl;
 import edu.uoc.ds.adt.util.Point;
 
 public class PR1Queue {
-    public final int CAPACITY = 10;
+//    private int CAPACITY;
 
     private Queue<Point> queue;
 
-    public PR1Queue() {
-        newQueue();
+    public PR1Queue(int length) {
+        newQueue(length);
     }
-    public void newQueue() {
-        queue = new QueueArrayImpl<>(CAPACITY);
+    public void newQueue(int length) {
+        queue = new QueueArrayImpl<>(length);
     }
 
     public Queue<Point> getQueue() {

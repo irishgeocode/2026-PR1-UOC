@@ -51,8 +51,8 @@ public class ArchimedeanSpiral extends JPanel {
         double thetaMax = 10 * Math.PI;
         double step = 0.05;
 
-//        Point[] points = SpiralGenerator.generate(a, b, thetaMax, step);
-        Point[] points = SpiralGeneratorDummy.generate();
+        Point[] points = SpiralGenerator.generate(a, b, thetaMax, step);
+//        Point[] points = SpiralGeneratorDummy.generate();
 
 
         ArchimedeanSpiral panel = new ArchimedeanSpiral(points);

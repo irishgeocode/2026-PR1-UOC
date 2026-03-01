@@ -2,6 +2,7 @@ package edu.uoc.ds.adt;
 
 import edu.uoc.ds.adt.sequential.Queue;
 import edu.uoc.ds.adt.util.Point;
+import edu.uoc.ds.adt.util.SpiralGenerator;
 import edu.uoc.ds.traversal.Iterator;
 import org.junit.After;
 import org.junit.Assert;
