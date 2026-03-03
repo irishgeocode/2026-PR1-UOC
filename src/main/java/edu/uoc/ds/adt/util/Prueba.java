@@ -1,5 +1,12 @@
 package edu.uoc.ds.adt.util;
 
+import org.apache.commons.csv.CSVParser;
+import org.apache.commons.csv.CSVRecord;
+//import edu.uoc.ds.adt.util.CSVUtil;
+//import edu.uoc.ds.adt.util.DateUtils;
+import org.apache.commons.csv.CSVParser;
+import org.apache.commons.csv.CSVRecord;
+
 import java.util.Arrays;
 
 public class Prueba {
@@ -13,7 +20,7 @@ public class Prueba {
 
     public static void main(String[] args) {
         System.out.println("Hola Mundo");
-        System.out.println(POINTSTEMP.length);
+        /*System.out.println(POINTSTEMP.length);
         System.out.println("Hola Mundo2");
 
         Point[] resTemp = new Point[POINTSTEMP.length];
@@ -28,6 +35,11 @@ public class Prueba {
 
         Point[] points = SpiralGeneratorDummy.generate();
 
-        System.out.println(Arrays.toString(points));
+        System.out.println(Arrays.toString(points));*/
+        CSVParser csvParser = CSVUtilPrueba.getCVSParser("/weatherData.csv");
+        for (CSVRecord record : csvParser) {
+            System.out.println(record);
+            System.out.println("===============");
+        }
     }
 }
