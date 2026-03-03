@@ -36,18 +36,6 @@ public class WeatherStationData {
         return stationName;
     }
 
-//    public String getProvince() {
-//        return province;
-//    }
-//
-//    public double getLongitude() {
-//        return longitude;
-//    }
-//
-//    public double getLatitude() {
-//        return latitude;
-//    }
-
     public double getAvgAirTemperature() {
         return avgAirTemperature;
     }
@@ -55,12 +43,4 @@ public class WeatherStationData {
     public double getPrecipitation() {
         return precipitation;
     }
-
-//    public double getMinAirTemperature() {
-//        return minAirTemperature;
-//    }
-//
-//    public double getMaxAirTemperature() {
-//        return maxAirTemperature;
-//    }
 }
